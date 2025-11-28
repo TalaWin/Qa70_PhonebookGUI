@@ -28,7 +28,6 @@ test {
     }
 }
 
-
 task qa(type:Test){
     //testClassesDirs = sourceSets.test.output.classesDirs
     //classpath = sourceSets.test.runtimeClasspath
